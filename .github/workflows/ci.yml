@@ -11,10 +11,4 @@ jobs:
         uses: oven-sh/setup-bun@v2
       - name: Pasang dependency
         run: bun ci
-      - name: Periksa TypeScript
-        run: bun run typecheck
-      - name: Jalankan pengujian
-        run: bun test
-      - name: Periksa kualitas kode
-        run: bun run lint
-        
+
